@@ -1,0 +1,10 @@
+[project]
+name = "DisplayHAT Dashboards"
+version = "1.0.0"
+description = "Miscellaneous realtime dashboards for the displayhatmini"
+requires-python = ">=3.12"
+
+dependencies = ["pygame", "displayhatmini", "requests", "feedparser"]
+
+[tool.setuptools]
+packages = ["dashboards", "utils", "daily_news", "PS2SMB"]

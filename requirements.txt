@@ -1,0 +1,7 @@
+#these are mandatory to use the displayhat
+pygame
+displayhatmini
+
+#these are used by the daily-news dashboard
+requests
+feedparser

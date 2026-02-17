@@ -1,0 +1,19 @@
+[Unit]
+Description=DisplayHAT Dashboard Startup Service
+After=network-online.target graphical.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+#replace raspberrypi with your username
+User=raspberrypi
+#do this because we change the working directory in the startup.sh file, this shouldn't need to be changed
+WorkingDirectory=/
+#replace the path to startup.sh with yours
+ExecStart=/bin/bash /home/raspberrypi/displayhat-dashboards/startup.sh
+Restart=on-failure
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/raspberrypi/.Xauthority
+
+[Install]
+WantedBy=graphical.target

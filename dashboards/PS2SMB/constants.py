@@ -1,0 +1,11 @@
+PLAYSTATION_COLOURS = [(236, 183, 49), (81, 117, 184), (92, 179, 155), (204, 34, 41)]
+INSTRUCTIONS = ["A: SCREEN", "B: PWROFF", "X: RESTART", "Y: STOP"]
+STATUS_COLOURS = {"Running!": (0, 255, 0), "Stopped.": (255, 0, 0), "Error.": (130, 130, 130)}
+STATUS_LED_COLOURS = {"Running!": (0.0, 0.5, 0.0), "Stopped.": (0.5, 0.0, 0.0), "Error.": (0.0, 0.0, 0.0)}
+TEXT_COLOUR = (255, 255, 255)
+BACKGROUND_COLOUR = (0, 0, 0)
+LOGO_PATH = "./dashboards/PS2SMB/img/ps2.png"
+LOGO_COORDINATES = (10, 10)
+LOGO_DIMENSIONS = (50, 50)
+LOGO_PADDING = 10
+UPDATE_INTERVAL = 1000 #in ms

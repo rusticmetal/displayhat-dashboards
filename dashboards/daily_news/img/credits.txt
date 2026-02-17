@@ -1,0 +1,3 @@
+These images are owned by Twemoji.
+
+https://github.com/twitter/twemoji
