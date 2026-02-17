@@ -121,7 +121,7 @@ Now turn on your PS2, open OPS2Loader and go to the Network Settings if you have
 
 <h3>My Network Settings (Direct Connection, no router)</h3>
 
-![My Network Settings (Direct Connection, no router)](img/networksettings.png)
+![My Network Settings (Direct Connection, no router)](img/networksettings.PNG)
 
 # Flags
 
